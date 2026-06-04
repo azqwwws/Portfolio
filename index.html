@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо веброзробника</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        ADEV
+    </div>
+
+    <nav class="nav" id="nav">
+        <a href="#hero">Головна</a>
+        <a href="#about">Про мене</a>
+        <a href="#projects">Проєкти</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+
+    <div class="header-buttons">
+        <button id="themeBtn" class="theme-btn">
+        </button>
+        <button id="menuBtn" class="menu-btn">
+        </button>
+    </div>
+</header>
+
+<section id="hero" class="hero hidden">
+    <div class="hero-content">
+        <h1>
+            Ласкаво просимо на сайт Антонець Анжеліки!
+        </h1>
+        <p>
+            Я створюю креативні вебрішення
+        </p>
+        <a href="#about" class="btn">
+            Дізнатися більше
+        </a>
+    </div>
+    <div class="hero-image">
+        <img src="img\pexels-dkomov-34803999.jpg" alt="Web Developer">
+    </div>
+</section>
+
+<section id="about" class="about hidden">
+    <h2>Про мене</h2>
+    <div class="about-content">
+        <img src="img/185124618.jfif" alt="Фото автора">
+        <div>
+            <p>
+                Привіт! Я веброзробник який любить дізнаватися та вчитися новому, особливо люблю дизайн!
+            </p>
+            <p>
+                Працюю з HTML, CSS, JavaScript та сучасними технологіями
+                веброзробки.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="projects hidden">
+    <h2>Мої проєкти</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+    <img src="img/photo_2026-06-03_18-57-22.jpg" alt="Проєкт 1">
+
+    <div class="project-info">
+        <h3>Волонтерська платформа</h3>
+        <p>
+            Сайт для залучення до волонтерської роботи та координації волонтерів.
+        </p>
+    </div>
+</div>
+
+<div class="project-card">
+    <img src="img/photo_2026-06-03_18-59-33.jpg" alt="Проєкт 2">
+
+    <div class="project-info">
+        <h3>Система бронювання авіаквитків</h3>
+        <p>
+            Консольний застосунок для пошуку, бронювання та оплати авіаквитків.
+        </p>
+    </div>
+</div>
+
+<div class="project-card">
+    <img src="img/photo_2026-06-03_18-58-01.jpg" alt="Проєкт 3">
+
+    <div class="project-info">
+        <h3>Портфоліо веброзробника</h3>
+        <p>
+            Адаптивний вебсайт із підтримкою тем, анімаціями та формою зворотного зв'язку.
+        </p>
+    </div>
+</div>
+    </div>
+</section>
+
+<section id="contacts" class="contacts hidden">
+    <h2>Контакти</h2>
+    <div class="contacts-container">
+        <form id="contactForm">
+            <input
+                type="text"
+                id="name"
+                placeholder="Ваше ім'я"
+                required>
+            <input
+                type="email"
+                id="email"
+                placeholder="Ваш Email"
+                required>
+            <textarea
+                id="message"
+                rows="6"
+                placeholder="Ваше повідомлення"
+                required></textarea>
+            <button type="submit" class="btn">
+                Надіслати
+            </button>
+        </form>
+        <div class="contact-info">
+            <h3>Контактна інформація</h3>
+            <p>
+                Email:
+                aanzhe.lika2001@gmail.com
+            </p>
+            <p>
+                GitHub:
+                github.com/azqwwws
+            </p>
+            <p>
+                LinkedIn:
+                github.com/azqwwws
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 Вебстудія Антонець Анжеліки
+    </p>
+    <button id="topBtn">
+        Догори
+    </button>
+</footer>
+<script src="js/theme.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/form.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
